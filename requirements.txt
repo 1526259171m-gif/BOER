@@ -1,0 +1,5 @@
+# Runtime dependencies for the academic-slide-deck Skill (text-only declaration).
+# The Skill scripts require python-pptx; the Skill instructs the agent to run
+# `pip install python-pptx` when the import fails, so the deck can still be
+# produced on images without it preinstalled.
+python-pptx>=0.6.21
